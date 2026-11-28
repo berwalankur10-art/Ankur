@@ -1,0 +1,92 @@
+# Hi, I'm Ankur Berwal 👋
+
+### Electronics & Communication Engineering | VLSI | ASIC Digital Design | Embedded Systems
+
+I'm an Electronics and Communication Engineering student passionate about semiconductor technology, digital hardware design, and intelligent embedded systems.
+
+I enjoy developing hardware-oriented projects, exploring CMOS circuit design, and implementing digital systems using HDL and industry-standard EDA tools.
+
+- 🔭 Working on **VLSI, ASIC Digital Design & Embedded Systems**
+- 💻 Interested in **RTL Design, FPGA, CMOS & Mixed-Signal Circuits**
+- 🌱 Exploring **Advanced Digital Design and Semiconductor Technologies**
+- ⚡ Building practical solutions using **ESP32, Verilog and IoT**
+- 🎯 Career interests: **ASIC Design, VLSI, Embedded Systems and Hardware Engineering**
+
+---
+
+## 🛠️ Technical Skills
+
+### Hardware Description Languages
+[Verilog]
+[VHDL]
+
+### EDA & Development Tools
+![Cadence]
+![Vivado]
+![MATLAB]
+
+### Programming & Embedded Systems
+![C]
+![Python]
+![ESP32]
+![Arduino]
+
+### Core Areas
+- Digital Logic Design and RTL Development
+- CMOS and MOSFET Circuit Design
+- ASIC Design Fundamentals
+- Analog and Mixed-Signal Design
+- FPGA-Based Digital Systems
+- Embedded Systems and IoT
+
+---
+
+## 🚀 Featured Projects
+
+### 1. 6-Bit CMOS Pipeline ADC
+**Tools:** Cadence Virtuoso | 90 nm CMOS
+
+- Designed a six-stage, 1-bit-per-stage CMOS pipeline ADC at schematic level.
+- Explored sampling, comparison, reference selection and residue amplification.
+- Studied ADC conversion principles and multi-stage signal processing.
+- Performed pre-layout schematic simulation.
+
+### 2. AquaGuard – Smart Water Leakage Detection System
+**Technologies:** ESP32 | Flow Sensors | Blynk IoT
+
+- Developed an IoT-based water leakage monitoring prototype.
+- Integrated three flow sensors to monitor separate water taps.
+- Used ESP32 to collect and process sensor pulse data.
+- Implemented real-time flow monitoring and dashboard-based visualization using Blynk.
+- Designed the system for early leakage detection and water management.
+
+### 3. Digital Design Using Verilog HDL
+**Tools:** Verilog HDL | Xilinx Vivado
+
+- Implemented digital logic circuits using Verilog HDL.
+- Practiced multiplexers, adders, counters, ALUs and sequential circuits.
+- Developed simulation testbenches and verified RTL functionality.
+
+---
+
+## 📚 Areas of Interest
+
+- ASIC Digital Design
+- RTL Design and Verification
+- VLSI Design and Semiconductor Technology
+- CMOS Analog and Mixed-Signal Circuits
+- FPGA and SoC Development
+- Embedded Systems and IoT
+
+---
+
+
+## 🤝 Connect With Me
+
+- GitHub: [@berwalankur10-art](https://github.com/berwalankur10-art)
+- LinkedIn: linkedin.com/in/ankur-berwal-316613336
+- Email: berwalankur10@gmail.com
+
+---
+
+*Always learning, designing, building and exploring the world of hardware engineering.*
